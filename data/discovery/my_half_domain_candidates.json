@@ -27,9 +27,9 @@
     "WY"
   ],
   "jurisdictionsInAtlas": 1577,
-  "matchedJurisdictions": 1167,
-  "domainCount": 1904,
-  "unmatchedJurisdictions": 410,
+  "matchedJurisdictions": 1168,
+  "domainCount": 1905,
+  "unmatchedJurisdictions": 409,
   "governmentDomainNotStaffVerified": true,
   "sources": [
     "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
@@ -18215,6 +18215,26 @@
           "county": "Highland",
           "fips": "39071",
           "gsaStatus": "accepted term"
+        }
+      ]
+    },
+    {
+      "state": "OH",
+      "county": "Holmes",
+      "full": "Holmes County",
+      "fips": "39075",
+      "jurisdictionId": "r2083",
+      "domains": [
+        {
+          "domain": "holmesengineeroh.gov",
+          "url": "https://holmesengineeroh.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Holmes County Engineer",
+          "state": "OH",
+          "county": "Holmes",
+          "fips": "39075"
         }
       ]
     },
