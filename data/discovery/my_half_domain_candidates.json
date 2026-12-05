@@ -27,9 +27,9 @@
     "WY"
   ],
   "jurisdictionsInAtlas": 1577,
-  "matchedJurisdictions": 1168,
-  "domainCount": 1905,
-  "unmatchedJurisdictions": 409,
+  "matchedJurisdictions": 1169,
+  "domainCount": 1906,
+  "unmatchedJurisdictions": 408,
   "governmentDomainNotStaffVerified": true,
   "sources": [
     "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
@@ -6943,6 +6943,26 @@
           "state": "KY",
           "county": "Taylor",
           "fips": "21217"
+        }
+      ]
+    },
+    {
+      "state": "KY",
+      "county": "Todd",
+      "full": "Todd County",
+      "fips": "21219",
+      "jurisdictionId": "r1105",
+      "domains": [
+        {
+          "domain": "toddcountyky.gov",
+          "url": "https://toddcountyky.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Todd County",
+          "state": "KY",
+          "county": "Todd",
+          "fips": "21219"
         }
       ]
     },
