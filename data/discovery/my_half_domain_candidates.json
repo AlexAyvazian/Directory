@@ -28,7 +28,7 @@
   ],
   "jurisdictionsInAtlas": 1577,
   "matchedJurisdictions": 1169,
-  "domainCount": 1906,
+  "domainCount": 1905,
   "unmatchedJurisdictions": 408,
   "governmentDomainNotStaffVerified": true,
   "sources": [
@@ -26342,17 +26342,6 @@
           "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
           "status": "registered-domain-not-confirmed-as-live-staff-site",
           "organization": "Harrison County",
-          "state": "TX",
-          "county": "Harrison",
-          "fips": "48203"
-        },
-        {
-          "domain": "harrisontx.gov",
-          "url": "https://harrisontx.gov",
-          "registry": "CISA .gov domain registration",
-          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
-          "status": "registered-domain-not-confirmed-as-live-staff-site",
-          "organization": "Harrison County Texas",
           "state": "TX",
           "county": "Harrison",
           "fips": "48203"
