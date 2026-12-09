@@ -28,7 +28,7 @@
   ],
   "jurisdictionsInAtlas": 1577,
   "matchedJurisdictions": 1169,
-  "domainCount": 1905,
+  "domainCount": 1906,
   "unmatchedJurisdictions": 408,
   "governmentDomainNotStaffVerified": true,
   "sources": [
@@ -2948,6 +2948,17 @@
           "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
           "status": "registered-domain-not-confirmed-as-live-staff-site",
           "organization": "Alameda County",
+          "state": "CA",
+          "county": "Alameda",
+          "fips": "06001"
+        },
+        {
+          "domain": "alamedacounty.gov",
+          "url": "https://alamedacounty.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "County of Alameda",
           "state": "CA",
           "county": "Alameda",
           "fips": "06001"
