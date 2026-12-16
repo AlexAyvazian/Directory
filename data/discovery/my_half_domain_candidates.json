@@ -28,7 +28,7 @@
   ],
   "jurisdictionsInAtlas": 1577,
   "matchedJurisdictions": 1169,
-  "domainCount": 1906,
+  "domainCount": 1908,
   "unmatchedJurisdictions": 408,
   "governmentDomainNotStaffVerified": true,
   "sources": [
@@ -19090,6 +19090,17 @@
       "jurisdictionId": "r2111",
       "domains": [
         {
+          "domain": "pikecountyengineeroh.gov",
+          "url": "https://pikecountyengineeroh.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Pike County Engineer's Office",
+          "state": "OH",
+          "county": "Pike",
+          "fips": "39131"
+        },
+        {
           "domain": "pikecountyohcommissioners.gov",
           "url": "https://pikecountyohcommissioners.gov",
           "registry": "CISA .gov domain registration",
@@ -26027,6 +26038,17 @@
       "fips": "48177",
       "jurisdictionId": "r2614",
       "domains": [
+        {
+          "domain": "gonzalescounty.gov",
+          "url": "https://gonzalescounty.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Gonzales County",
+          "state": "TX",
+          "county": "Gonzales",
+          "fips": "48177"
+        },
         {
           "domain": "co.gonzales.tx.us",
           "url": "https://co.gonzales.tx.us",
