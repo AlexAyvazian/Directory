@@ -28,7 +28,7 @@
   ],
   "jurisdictionsInAtlas": 1577,
   "matchedJurisdictions": 1169,
-  "domainCount": 1908,
+  "domainCount": 1909,
   "unmatchedJurisdictions": 408,
   "governmentDomainNotStaffVerified": true,
   "sources": [
@@ -16925,6 +16925,17 @@
           "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
           "status": "registered-domain-not-confirmed-as-live-staff-site",
           "organization": "Douglas County",
+          "state": "NV",
+          "county": "Douglas",
+          "fips": "32005"
+        },
+        {
+          "domain": "townofgardnerville.gov",
+          "url": "https://townofgardnerville.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Town of Gardnerville part of Douglas County Government",
           "state": "NV",
           "county": "Douglas",
           "fips": "32005"
