@@ -27,9 +27,9 @@
     "WY"
   ],
   "jurisdictionsInAtlas": 1577,
-  "matchedJurisdictions": 1169,
-  "domainCount": 1909,
-  "unmatchedJurisdictions": 408,
+  "matchedJurisdictions": 1170,
+  "domainCount": 1910,
+  "unmatchedJurisdictions": 407,
   "governmentDomainNotStaffVerified": true,
   "sources": [
     "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
@@ -3213,6 +3213,26 @@
           "state": "CA",
           "county": "Fresno",
           "fips": "06019"
+        }
+      ]
+    },
+    {
+      "state": "CA",
+      "county": "Glenn",
+      "full": "Glenn County",
+      "fips": "06021",
+      "jurisdictionId": "r198",
+      "domains": [
+        {
+          "domain": "countyofglenn.gov",
+          "url": "https://countyofglenn.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "County of Glenn",
+          "state": "CA",
+          "county": "Glenn",
+          "fips": "06021"
         }
       ]
     },
