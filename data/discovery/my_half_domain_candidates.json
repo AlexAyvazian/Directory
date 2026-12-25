@@ -27,9 +27,9 @@
     "WY"
   ],
   "jurisdictionsInAtlas": 1577,
-  "matchedJurisdictions": 1170,
-  "domainCount": 1910,
-  "unmatchedJurisdictions": 407,
+  "matchedJurisdictions": 1171,
+  "domainCount": 1911,
+  "unmatchedJurisdictions": 406,
   "governmentDomainNotStaffVerified": true,
   "sources": [
     "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
@@ -12112,6 +12112,26 @@
           "state": "MO",
           "county": "Webster",
           "fips": "29225"
+        }
+      ]
+    },
+    {
+      "state": "MO",
+      "county": "Worth",
+      "full": "Worth County",
+      "fips": "29227",
+      "jurisdictionId": "r1517",
+      "domains": [
+        {
+          "domain": "worthcountymo.gov",
+          "url": "https://worthcountymo.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "County of Worth",
+          "state": "MO",
+          "county": "Worth",
+          "fips": "29227"
         }
       ]
     },
