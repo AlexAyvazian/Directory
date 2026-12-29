@@ -28,7 +28,7 @@
   ],
   "jurisdictionsInAtlas": 1577,
   "matchedJurisdictions": 1171,
-  "domainCount": 1911,
+  "domainCount": 1912,
   "unmatchedJurisdictions": 406,
   "governmentDomainNotStaffVerified": true,
   "sources": [
@@ -24948,6 +24948,17 @@
       "fips": "48081",
       "jurisdictionId": "r2566",
       "domains": [
+        {
+          "domain": "cokecounty.gov",
+          "url": "https://cokecounty.gov",
+          "registry": "CISA .gov domain registration",
+          "registrySource": "https://raw.githubusercontent.com/cisagov/dotgov-data/main/current-full.csv",
+          "status": "registered-domain-not-confirmed-as-live-staff-site",
+          "organization": "Coke County",
+          "state": "TX",
+          "county": "Coke",
+          "fips": "48081"
+        },
         {
           "domain": "co.coke.tx.us",
           "url": "https://co.coke.tx.us",
